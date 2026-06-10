@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Check Connect</string>
+    <string name="connected">Connected</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="available">Yes , you are onlien.The internet connection is available.</string>
+    <string name="Connection">Wake Up Your Internet Connection to access this part of the application.</string>
+</resources>
